@@ -1,0 +1,67 @@
+BRAINSTORM — LANÇAMENTO DO CURSO "AUTOMAÇÃO COM IA"
+Sessão realizada em: 20/03/2026
+Participantes: Millene, Thiago, Beatriz, Lucas
+
+== IDEIAS DE CONTEÚDO ==
+
+Módulo 1: Fundamentos
+- O que é automação com IA (não confundir com RPA tradicional)
+- Diferença entre automação baseada em regras vs automação inteligente
+- Quando usar IA e quando um script simples resolve
+- Demo: automatizar organização de pasta de downloads com Claude
+
+Módulo 2: Ferramentas
+- Make (ex-Integromat) para fluxos visuais
+- Zapier para integrações rápidas
+- n8n para quem quer self-hosted
+- Claude API + Python para automações custom
+- Comparativo: quando usar cada uma (tabela de decisão)
+
+Módulo 3: Projetos Práticos
+Ideia 1: Bot de atendimento no WhatsApp que responde FAQ
+Ideia 2: Sistema que lê e-mails, classifica por urgência e sugere resposta
+Ideia 3: Pipeline que monitora menções da marca no Twitter e gera relatório semanal
+Ideia 4: Automação de onboarding — novo funcionário recebe sequência de e-mails com materiais
+
+Módulo 4: IA no dia a dia
+- Como criar prompts reutilizáveis (prompt library pessoal)
+- Automatizar criação de conteúdo para redes sociais
+- Gerar relatórios automáticos a partir de planilhas
+- Thiago sugeriu: incluir um "desafio da semana" para engajar alunos
+
+== ESTRATÉGIA DE LANÇAMENTO ==
+
+Pré-lançamento (2 semanas antes):
+- Série de 5 Reels mostrando automações "antes e depois"
+- Lista de espera com bônus para os primeiros 200 inscritos
+- Beatriz sugere: live no YouTube com demo ao vivo de uma automação sendo construída do zero
+- Lucas: criar uma landing page com calculadora de "quanto tempo você perde por semana em tarefas manuais"
+
+Lançamento (semana D):
+- E-mail para base (segmentar por quem já comprou curso de programação)
+- Webinar gratuito: "3 automações que qualquer pessoa pode criar em 30 minutos"
+- Depoimento de beta testers (convidar 10 alunos para testar 1 semana antes)
+- Preço de lançamento com desconto de 40% nos primeiros 3 dias
+
+Pós-lançamento:
+- Grupo no Discord exclusivo para alunos
+- Sessão de Q&A ao vivo semanal no primeiro mês
+- Certificado de conclusão com badge digital
+
+== PREOCUPAÇÕES / RISCOS ==
+
+- Thiago: "O mercado tá saturado de curso de IA. Precisamos de um diferencial forte."
+  → Diferencial proposto: foco em RESULTADO, não ferramenta. Cada módulo termina com um projeto funcionando.
+- Beatriz: "Cuidado com promessas de 'automatize tudo'. Expectativa irrealista gera reembolso."
+  → Solução: ser transparente sobre limitações. Incluir aula sobre "quando NÃO usar IA"
+- Lucas: "Preço precisa ser acessível mas não barato demais pra não desvalorizar"
+  → Proposta: R$ 497 com desconto de lançamento para R$ 297. Parcelamento em 12x.
+
+== PRÓXIMOS PASSOS ==
+
+- Millene: gravar aula piloto do módulo 1 até 28/03
+- Thiago: montar estrutura da landing page até 30/03
+- Beatriz: criar roteiro dos 5 Reels até 01/04
+- Lucas: pesquisar ferramentas de calculadora interativa para a LP até 01/04
+- TODOS: revisar e validar a ementa final até 02/04
+- Decisão sobre plataforma de hospedagem (Hotmart vs própria) até 03/04

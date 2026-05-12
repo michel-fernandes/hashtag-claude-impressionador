@@ -1,0 +1,71 @@
+RELATÓRIO DE STATUS — PROJETO PLATAFORMA E-LEARNING
+Período: Março 2026
+Responsável: Mariana Costa (Gerente de Projeto)
+
+RESUMO GERAL
+
+O projeto da plataforma de e-learning atingiu 65% de conclusão, com 2 semanas de atraso em relação ao cronograma original. O atraso é atribuído à complexidade inesperada na integração com o gateway de pagamento e à saída de um desenvolvedor sênior da equipe em fevereiro.
+
+Apesar do atraso, a qualidade das entregas está acima do esperado e o cliente demonstrou satisfação nas últimas 3 demos.
+
+MÓDULOS E STATUS
+
+1. Autenticação e Perfil de Usuário — CONCLUÍDO (100%)
+   - Login social (Google, Apple) funcionando
+   - Perfil com foto, bio e certificados
+   - Testes automatizados completos
+
+2. Catálogo de Cursos — CONCLUÍDO (100%)
+   - Busca com filtros por categoria, nível e duração
+   - Sistema de avaliação por estrelas
+   - Integração com CDN para thumbnails
+
+3. Player de Vídeo — EM ANDAMENTO (80%)
+   - Reprodução adaptativa (HLS) funcionando
+   - Marcadores de progresso implementados
+   - PENDENTE: legendas automáticas (aguardando API do fornecedor)
+   - PENDENTE: modo picture-in-picture no mobile
+
+4. Sistema de Pagamentos — EM ANDAMENTO (45%)
+   - Integração com Stripe iniciada mas com problemas de webhook
+   - Fluxo de assinatura mensal desenhado, falta implementar
+   - Cupons de desconto não foram iniciados
+   - BLOQUEIO: documentação da API do Stripe desatualizada, equipe aguardando resposta do suporte
+
+5. Gamificação — NÃO INICIADO (0%)
+   - Badges, pontos e ranking entre alunos
+   - Planejado para abril, mas pode ser empurrado para maio dependendo do módulo 4
+
+6. Área Administrativa — EM ANDAMENTO (60%)
+   - Dashboard do instrutor com métricas básicas
+   - Upload e organização de aulas funcionando
+   - PENDENTE: relatórios financeiros e exportação de dados
+
+RISCOS IDENTIFICADOS
+
+| Risco | Probabilidade | Impacto | Mitigação |
+|-------|--------------|---------|-----------|
+| Atraso no gateway de pagamento | Alta | Crítico | Avaliar alternativa ao Stripe (PagSeguro) |
+| Saída de mais membros da equipe | Média | Alto | Iniciar processo seletivo preventivo |
+| Custo de infraestrutura acima do orçado | Baixa | Médio | Migrar encoding de vídeo para processamento serverless |
+
+ORÇAMENTO
+
+- Budget total: R$ 480.000
+- Gasto até agora: R$ 312.000 (65%)
+- Projeção final: R$ 510.000 (estouro de 6,25%)
+- Principal causa do estouro: contratação de freelancer para cobrir a vaga aberta
+
+PRÓXIMOS PASSOS (ABRIL 2026)
+
+1. Resolver bloqueio do Stripe ou migrar para PagSeguro — decisão até 03/04
+2. Finalizar player de vídeo (legendas + PiP) — prazo 11/04
+3. Implementar fluxo completo de assinatura — prazo 18/04
+4. Iniciar módulo de gamificação — a partir de 21/04
+5. Demo para o cliente com módulo de pagamento funcionando — 25/04
+
+SOLICITAÇÕES À DIRETORIA
+
+- Aprovação do orçamento adicional de R$ 30.000 para cobrir o estouro projetado
+- Autorização para contratar 1 dev pleno para reforçar a equipe até o final do projeto
+- Definição sobre prioridade: gamificação ou relatórios financeiros primeiro?

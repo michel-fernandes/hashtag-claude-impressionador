@@ -1,0 +1,1 @@
+<<link>>(https://github.com/anthropics/skills?tab=readme-ov-files) - Repositório do GitHub para o projeto de habilidades da Anthropics, onde você pode encontrar informações sobre as habilidades disponíveis e como usá-las.

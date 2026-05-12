@@ -1,0 +1,44 @@
+ATA DE REUNIÃO — SPRINT REVIEW #14
+Data: 24/03/2026 | 14h00-15h30
+Participantes: Ana (PM), Carlos (Dev Lead), Juliana (Design), Pedro (QA), Fernanda (Stakeholder)
+
+PAUTA: Revisão das entregas do sprint 14 e planejamento do sprint 15.
+
+PONTOS DISCUTIDOS:
+
+1. Status do app mobile (Carlos)
+- Tela de onboarding finalizada e aprovada pelo design
+- Bug crítico no login com Google ainda aberto — precisa resolver até sexta-feira 28/03
+- Performance da listagem de produtos melhorou 40% após refatoração
+- Carlos vai precisar de apoio do Pedro para testes de carga na API
+
+2. Redesign do dashboard (Juliana)
+- Protótipo no Figma está 80% completo
+- Falta definir os gráficos da seção de métricas — Juliana vai agendar call com Fernanda até quarta
+- Componentes do design system foram atualizados no Storybook
+- Ana sugeriu incluir modo escuro na v2, não na v1
+
+3. Testes automatizados (Pedro)
+- Cobertura subiu de 62% para 78%
+- Identificou 3 fluxos críticos sem teste: checkout, recuperação de senha e upload de avatar
+- Vai priorizar checkout e recuperação de senha no sprint 15
+- Upload de avatar fica para sprint 16
+
+4. Feedback do cliente (Fernanda)
+- Cliente X elogiou a velocidade das últimas entregas
+- Pediu urgência na feature de exportação de relatórios em PDF — precisa para apresentação ao board dia 10/04
+- Sugeriu adicionar filtros por período no dashboard
+- Fernanda vai enviar documento com requisitos detalhados até segunda 31/03
+
+DECISÕES:
+- Sprint 15 terá foco em: bug do login, feature de exportação PDF e testes dos fluxos críticos
+- Daily vai mudar para 9h30 (antes era 10h) a pedido do Carlos
+- Próxima sprint review: 07/04 às 14h
+
+AÇÕES PENDENTES:
+- Carlos: corrigir bug login Google (prazo: 28/03)
+- Juliana: agendar call com Fernanda sobre métricas (prazo: 26/03)
+- Pedro: criar testes para checkout e recuperação de senha (sprint 15)
+- Fernanda: enviar requisitos da exportação PDF (prazo: 31/03)
+- Ana: criar tickets no Jira para sprint 15 (prazo: 25/03)
+- Carlos + Pedro: teste de carga na API (prazo: 01/04)
